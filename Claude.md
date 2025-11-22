@@ -12,10 +12,21 @@ Always check the latest requirements at: https://developer.android.com/google/pl
 - **Min SDK:** API 24 (Android 7.0) recommended for broad compatibility
 - **Compile SDK:** API 35 or latest available
 
+### Gradle Version Requirements
+Always check the latest versions at: https://developer.android.com/build/releases/gradle-plugin
+
+**Current Requirements (as of November 2025):**
+- **Android Gradle Plugin (AGP):** 8.13.0
+- **Gradle:** 8.13 (minimum required for AGP 8.13)
+- **JDK:** 17 (minimum and default for AGP 8.13)
+- **SDK Build Tools:** 35.0.0 (minimum and default)
+
+**Important:** Never use dynamic dependencies in version numbers (e.g., `'8.13.+'`). Always specify exact versions to avoid unexpected updates and compatibility issues.
+
 ### Development Environment
-- **Android Studio:** Latest stable version (Hedgehog 2023.1.1 or later)
-- **JDK:** Version 17 or later
-- **Gradle:** 8.7.3 or later
+- **Android Studio:** Latest stable version (Otter 2025.2.1 or later)
+- **JDK:** Version 17 (required)
+- **Gradle:** 8.13 or later
 - **Kotlin:** Latest stable version (2.1.0 or later)
 
 ### Build Configuration
@@ -23,9 +34,20 @@ Always check the latest requirements at: https://developer.android.com/google/pl
 #### Root build.gradle
 ```gradle
 plugins {
-    id 'com.android.application' version '8.7.3' apply false
+    id 'com.android.application' version '8.13.0' apply false
     id 'org.jetbrains.kotlin.android' version '2.1.0' apply false
 }
+```
+
+#### gradle-wrapper.properties
+```properties
+distributionBase=GRADLE_USER_HOME
+distributionPath=wrapper/dists
+distributionUrl=https\://services.gradle.org/distributions/gradle-8.13-bin.zip
+networkTimeout=10000
+validateDistributionUrl=true
+zipStoreBase=GRADLE_USER_HOME
+zipStorePath=wrapper/dists
 ```
 
 #### app/build.gradle
