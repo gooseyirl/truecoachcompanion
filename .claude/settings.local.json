@@ -9,7 +9,8 @@
       "WebFetch(domain:play.google.com)",
       "WebFetch(domain:github.com)",
       "Bash(gradlew build:*)",
-      "Bash(gradlew.bat build:*)"
+      "Bash(gradlew.bat build:*)",
+      "Bash(copy \"true-coach-companion-icon.png\" \"app\\src\\main\\res\\drawable\\ic_launcher_foreground.png\")"
     ],
     "deny": [],
     "ask": []
