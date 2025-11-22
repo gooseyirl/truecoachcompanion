@@ -1,6 +1,22 @@
 # TrueCoach Companion
 
-An Android companion application for TrueCoach.
+An Android companion application to help you log workouts faster in TrueCoach.
+
+## Features
+
+### Workout Logging
+- **Quick Entry**: Log your workouts with exercise name, sets, reps, and weight
+- **Copy from Last Week**: Instantly copy last week's workout data as a starting point
+- **Clipboard Support**: Copy formatted workout data to paste into TrueCoach app or website
+- **Workout History**: View all your logged workouts in chronological order
+
+### How It Works
+1. Add a new workout and select the date
+2. Click "Copy from Last Week" to automatically fill in last week's data
+3. Adjust weights, reps, or sets as needed
+4. Save the workout
+5. From the main screen, tap "Copy" to copy the formatted workout to clipboard
+6. Paste into TrueCoach app or website
 
 ## Project Information
 
@@ -69,15 +85,26 @@ This project uses Kotlin and follows Android's official Kotlin style guide.
 
 ### Architecture
 The application follows modern Android development practices:
-- MVVM architecture pattern
+- MVVM architecture pattern with Repository
+- Room database for local data persistence
+- Kotlin Coroutines for asynchronous operations
 - ViewBinding for view interactions
 - Material Design 3 components
+- RecyclerView with ListAdapter for efficient list display
+
+### Database Schema
+- **Workout**: Stores workout metadata (date, name)
+- **WorkoutExercise**: Stores individual exercise data (name, sets, reps, weight)
 
 ## Version History
 
 ### 1.0 (Build 1) - Initial Release
 - Initial project setup
 - Basic application structure
+- Workout logging with sets, reps, and weight
+- Copy from last week feature
+- Clipboard export functionality
+- Local database storage with Room
 
 ## License
 

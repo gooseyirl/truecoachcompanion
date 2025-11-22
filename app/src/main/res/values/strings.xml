@@ -1,4 +1,34 @@
 <resources>
     <string name="app_name">TrueCoach Companion</string>
     <string name="welcome_message">Welcome to TrueCoach Companion</string>
+
+    <!-- Main Screen -->
+    <string name="add_workout">Add Workout</string>
+    <string name="no_workouts_yet">No workouts yet. Tap + to add your first workout!</string>
+    <string name="copy">Copy</string>
+    <string name="exercises_count">%d exercises</string>
+
+    <!-- Add Workout Screen -->
+    <string name="workout_name">Workout Name</string>
+    <string name="select_date">Select Date</string>
+    <string name="selected_date">Selected: %s</string>
+    <string name="copy_from_last_week">Copy from Last Week</string>
+    <string name="exercises">Exercises</string>
+    <string name="add_exercise">Add Exercise</string>
+    <string name="save_workout">Save Workout</string>
+
+    <!-- Exercise Input -->
+    <string name="exercise_name">Exercise Name</string>
+    <string name="sets">Sets</string>
+    <string name="reps">Reps</string>
+    <string name="weight_kg">Weight (kg)</string>
+    <string name="delete_exercise">Delete Exercise</string>
+
+    <!-- Messages -->
+    <string name="workout_saved">Workout saved successfully</string>
+    <string name="copied_to_clipboard">Copied to clipboard</string>
+    <string name="no_workout_last_week">No workout found from last week</string>
+    <string name="copied_from_last_week">Copied workout from last week</string>
+    <string name="please_fill_all_fields">Please fill in all fields</string>
+    <string name="please_add_exercises">Please add at least one exercise</string>
 </resources>
